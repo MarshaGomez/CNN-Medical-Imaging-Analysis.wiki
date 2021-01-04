@@ -7,6 +7,7 @@
 |[Project Aims and Requirements](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/wiki/Project-Aims-and-Requirements)|Points to complete. Task details|
 |[Project Submission](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/wiki/Project-Submission)|Instructions for deliver the project|
 |[References](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/wiki/References)|Honor Code*. Extra material read to complete the project|
+|[Final Report](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/blob/main/Report/Report.pdf)|Report Generated after complete with all the task specifications|
 
 - **Honor code**: you can consult any papers, references, or available implementations for ideas and code, but you must clearly cite your sources in your code and in your report. The information leakage between groups is not allowed: originality of the work will be taken into account in the project assessment. 
 
