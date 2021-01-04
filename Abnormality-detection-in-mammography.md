@@ -38,7 +38,7 @@ Such description enables another fine-grained task: **abnormality diagnosis clas
 In the following you can find a sample image from the original dataset:
 
 
-(Image Here)
+![Project Dataset](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/blob/main/Report/img/project.png)
 
 Please notice that:
 - Full images have a high resolution, e.g. 3000x4000
