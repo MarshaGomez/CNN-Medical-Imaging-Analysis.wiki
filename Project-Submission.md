@@ -41,5 +41,4 @@ In other words, you must include
         
 - File **Submission.csv** with the predictions of your best classifier (or composite classifier) evaluated on the **private_test_images** for the problem of **diagnosis classification (benign v malignant**). The submission guidelines can be found in the Notebook **Contest.ipynb**. The file must be comply with the following format, i.e. one label per line (0 for benign, 1 for malignant):
 
-
-(Image Here)
+![Project Result](https://github.com/MarshaGomez/CNN-Medical-Imaging-Analysis/blob/main/Report/img/project1.png)
