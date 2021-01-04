@@ -12,7 +12,7 @@
 
 - **Collaboration**: We are students of the University of Pisa, Italy.
 
-|Name|Git Link|
+|Name|Git Profile|
 |---------------|-----------|
 |Alessio Schiavo|[aleschiavo94](https://github.com/aleschiavo94)|
 |Mattia Daole|[MattiaDaole](https://github.com/MattiaDaole)|
