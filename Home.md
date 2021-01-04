@@ -1,5 +1,4 @@
-# General Remarks
-
+# Home
 
 |Wiki Page|Description|
 |---------------|-----------|
@@ -18,5 +17,3 @@
 |Alessio Schiavo|[aleschiavo94](https://github.com/aleschiavo94)|
 |Mattia Daole|[MattiaDaole](https://github.com/MattiaDaole)|
 |Marsha Gómez Gómez|[MarshaGomez](https://github.com/MarshaGomez)|
-
-
